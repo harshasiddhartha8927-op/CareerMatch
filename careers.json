@@ -1,0 +1,12 @@
+{
+  "skills": ["Programming", "Mathematics", "Creativity", "Communication", "Logical Thinking", "Leadership"],
+  "careers": {
+    "Software Engineer": [10, 7, 6, 6, 9, 5],
+    "Data Scientist": [8, 10, 5, 5, 10, 4],
+    "UI/UX Designer": [4, 3, 10, 8, 6, 5],
+    "Cybersecurity Analyst": [9, 7, 4, 5, 10, 4],
+    "Business Analyst": [5, 7, 6, 9, 8, 8],
+    "Entrepreneur": [5, 5, 9, 9, 7, 10],
+    "Digital Marketing Specialist": [3, 4, 9, 10, 6, 7]
+  }
+}
